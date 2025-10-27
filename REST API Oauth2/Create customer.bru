@@ -1,0 +1,26 @@
+meta {
+  name: Create customer
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:8000/customer
+  body: json
+  auth: inherit
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "name": "Hello 2"
+  }
+}
+
+settings {
+  encodeUrl: false
+  timeout: 0
+}

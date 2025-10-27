@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "REST API Oauth2",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

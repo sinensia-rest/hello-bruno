@@ -1,0 +1,26 @@
+meta {
+  name: Update customer
+  type: http
+  seq: 5
+}
+
+put {
+  url: http://localhost:8000/customer/1
+  body: json
+  auth: inherit
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "name": "Hello1"
+  }
+}
+
+settings {
+  encodeUrl: false
+  timeout: 0
+}
